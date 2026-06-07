@@ -523,6 +523,7 @@ const openaiModels = [
   "gpt-5-nano",
   "gpt-5",
   "gpt-5-chat-2025-01-01-preview",
+  "gpt5.5",
   "gpt-4o",
   "gpt-4o-2024-05-13",
   "gpt-4o-2024-08-06",
@@ -539,6 +540,9 @@ const openaiModels = [
   "o3-mini",
   "o3",
   "o4-mini",
+  // dmxapi custom models (via OpenAI-compatible API)
+  "claude-opus-4-7-cc",
+  "claude-opus-4-7",
 ];
 
 const googleModels = [
@@ -640,6 +644,7 @@ const moonshotModels = [
   "kimi-thinking-preview",
   "kimi-k2-0711-preview",
   "kimi-latest",
+  "kimi-k2.6",
 ];
 
 const iflytekModels = [
@@ -650,7 +655,7 @@ const iflytekModels = [
   "4.0Ultra",
 ];
 
-const deepseekModels = ["deepseek-chat", "deepseek-coder", "deepseek-reasoner"];
+const deepseekModels = ["deepseek-chat", "deepseek-coder", "deepseek-reasoner", "deepseek-v4-pro", "deepseek-v4-flash"];
 
 const xAIModes = [
   "grok-beta",
@@ -678,6 +683,7 @@ const xAIModes = [
   "grok-4-fast-non-reasoning",
   "grok-4-fast-reasoning",
   "grok-code-fast-1",
+  "grok-4.2-thinking",
 ];
 
 const chatglmModels = [
