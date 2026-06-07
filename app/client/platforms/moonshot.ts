@@ -80,14 +80,17 @@ export class MoonshotApi implements LLMApi {
       },
     };
 
+    // kimi-k2.6 only allows temperature=1
+    const isKimiK26 = modelConfig.model === "kimi-k2.6";
+
     const requestPayload: RequestPayload = {
       messages,
       stream: options.config.stream,
       model: modelConfig.model,
-      temperature: modelConfig.temperature,
+      temperature: isKimiK26 ? 1 : modelConfig.temperature,
       presence_penalty: modelConfig.presence_penalty,
       frequency_penalty: modelConfig.frequency_penalty,
-      top_p: modelConfig.top_p,
+      top_p: isKimiK26 ? 1 : modelConfig.top_p,
       // max_tokens: Math.max(modelConfig.max_tokens, 1024),
       // Please do not ask me why not send max_tokens, no reason, this param is just shit, I dont want to explain anymore.
     };
